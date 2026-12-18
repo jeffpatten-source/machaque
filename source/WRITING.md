@@ -38,7 +38,7 @@ Then run `cd /home/claude/machaque-repo/source && python3 -c "import sys; sys.pa
 - Vocabulary is a broad mix: daily life in Spain, food and wine, restaurants and bars, travel, work, family, friends, news, neighbours, the doctor, shopping. Not mostly wine.
 - About 5 items per unit in everyday colloquial register (cue "(a un amigo, coloquial)" or similar), using things like "vale", "venga", "es que", "tío", "a ver si", "¡Ojalá!", "me da igual que…".
 - Contrast items: include several items where the SAME trigger family takes the indicative or infinitive, so the learner must decide (e.g. "Quiero ir" vs "Quiero que vayas"; "Creo que viene" vs "No creo que venga").
-- Weaving (units 2 and up): about 6 items with `w=True` that combine this unit's structure with a structure from an EARLIER unit (list of earlier units below). Put them at the end of the list.
+- Weaving (units 2 and up): about 6 items with `w=True` that combine this unit's structure with a structure from an EARLIER unit (list of earlier units below). Put them at the end of the list. From unit 13 on, weaving items usually put an earlier unit's trigger into the past (e.g. unit 10's para que → para que + imperfect subjunctive) or mix this unit's structure with the present perfect subjunctive, ojalá, time clauses or commands from units 7–12.
 - `note`: one short line in Spanish, explaining the point of THAT item (irregular form, trigger, why subjunctive). Leave it "" to use the unit's default note. Never write English in notes.
 - Sentences: 6–18 words. Vary sentence length and person. Don't repeat the same verb more than 3 times in the unit.
 - Order the list so types are mixed (not all T then all G), with weaving items last.
@@ -57,3 +57,23 @@ Then run `cd /home/claude/machaque-repo/source && python3 -c "import sys; sys.pa
 10. Purpose: para que, a fin de que, con el fin de que + subj. vs para + infinitive (same subject) — Te lo explico para que lo entiendas.
 11. Future time clauses: cuando, en cuanto, tan pronto como, hasta que, mientras + subj. for the future; contrast with habitual/past + indicative (cuando llego, cuando llegué); no future tense after cuando — Cuando llegues, llámame.
 12. Commands: affirmative and negative imperative with pronouns (dímelo / no me lo digas), all persons incl. vosotros (sentaos, no os sentéis) and usted/ustedes; que + subj. for indirect commands (que lo haga él, que pase) — No se lo digáis.
+
+## Block B (units 13–26) — past subjunctive and sequence of tenses
+
+Every Block A trigger comes back in the past. Rules for these units, on top of everything above:
+
+- Forms: imperfect subjunctive in -ra only, built on the 3rd-person plural preterite (tuvieron → tuviera, dijeron → dijera, fueron → fuera, pidieron → pidiera, durmieron → durmiera, leyeron → leyera, oyeron → oyera, trajeron → trajera, condujeron → condujera). Drill the irregular stems hard across units 13–18: ser/ir, estar, tener, hacer, poder, poner, saber, venir, decir, querer, haber, dar, traer, conducir, andar, caber, plus stem-changers (pidiera, sintiera, durmiera, prefiriera, siguiera). Nosotros forms carry the accent (viniéramos); the checker forgives a missing accent.
+- Sequence of tenses: a past main verb (imperfect, preterite, pluperfect) or a conditional takes the imperfect subjunctive. Where the English is past, prompts and answers should be past.
+- Peninsular present perfect: "me ha pedido que…" (today, this week) can take either the present or the imperfect subjunctive (me ha pedido que le ayude / que le ayudara). If you use the present perfect in an answer, accept both, or rewrite the English so only one reading fits. Where the English simple past could be either preterite or present perfect in Spain (e.g. "She asked me this morning…"), accept both main-clause tenses.
+- Main-clause imperfect vs preterite: accept both where both are natural (quería que / quise que is NOT usually both; pidió que / pedía que often is). Don't accept a main-clause tense that changes the meaning.
+- Contrast items: include several items where the learner must choose present vs imperfect subjunctive from the tense of the main verb (Quiero que vengas / Quería que vinieras), and, as in Block A, items where the same trigger takes the indicative or an infinitive.
+- Never list -se forms in accepted answers (the checker turns -se into -ra). Never use -se in prompts, gaps or multiple-choice options; a multiple-choice distractor must never be the -se form of the correct answer.
+
+| # | Structure | Model sentence |
+|---|---|---|
+| 13 | Imperfect subjunctive (-ra) after past wishes and preferences: quería, prefería, esperaba, deseaba, me habría gustado no; quería + infinitive vs quería que + subj. Forms are the focus of this unit. | Quería que vinieras conmigo. |
+| 14 | Influence in the past: me pidió, nos aconsejó, les exigieron, os recomendó, me dijo (mandato) vs me dijo (información, indicativo), prohibieron, dejaba que, hizo que | Me pidió que le ayudara con la mudanza. |
+| 15 | Emotion and impersonal judgment in the past: me molestaba que, le alegró que, temíamos que, me daba pena que, era raro / lógico / normal / importante / una pena que; vs era verdad / estaba claro que + indicative | Era raro que no contestara. |
+| 16 | Doubt and denial in the past: no creía que, dudaba que, no pensaba que, no era cierto que, negó que vs creía / pensaba / estaba seguro de que + indicative; ¿creías que…? | No creía que fuera verdad. |
+| 17 | Ojalá + imperfect subjunctive for unlikely or impossible present and future wishes (ojalá tuviera, ojalá estuvieras aquí), contrasted with ojalá + present subjunctive for real possibilities (ojalá venga vs ojalá viniera) | Ojalá tuviera más tiempo. |
+| 18 | Como si + imperfect subjunctive (never indicative or present subjunctive after como si), in present and past narration; ni que + imperfect subjunctive (colloquial: ¡Ni que fuera tu padre!) | Habla como si lo supiera todo. |
